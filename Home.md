@@ -41,32 +41,38 @@ The game will be an endless scroller with a levels window popping out in the mid
  * Dust
  * ... (to be continued)
 
-# MVP MILESTONES
-### First Week (3rd MS Week)
-* Implement the basics kinetics of the player
-* Physics Basis
- * Adding gravity to the spacecraft
- * Adding collision detection of obstacles
+## MVP MILESTONES
+# Week 3
+* (Completed) Implement the basics kinetics of the player
+* (Completed) Physics Basics
+  * (Completed) Adding gravity to the spacecraft
+  * (Completed) Adding collision detection of obstacles
 
-### Second Week (4th MS Week)
-* Finish and fine tune the code from week one
+# Week 4
+* Finish and fine tune the code from previous week
 * Creating/Add more obstacles and extend the level
 * Implement one fully playable level at the minimum
+* Playtesting / Feedback
 
-### Third Week (5th MS Week)
-* Finish and fine tune the code from week two
+# Week 5
+* Finish and fine tune the code from previous week
 * Add more levels + obstacles to the game
 * Add ability to save user data
 
-### Fourth Week (6th MS Week)
+# Week 6
 * Finish and fine tune the code from the start
-* Add more levels (possibly)
 * Game polishing
+  * Add SFX
+  * Improve Artwork
+  * End Screen
+  * Main Menu
+* Playtesting
 
-### Fifth Week (7th MS Week)
-* Game polishing
+# Week 7
+* Continue Game polishing from previous week
 * Code debugging & play testing
 
-### Sixth Week (8th MS Week)
+# Week 8
 * Minute detail polishing
+* Screenshots / Descriptions
 * Apple Store upload
